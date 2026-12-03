@@ -7,9 +7,7 @@
   <a href="privacy_policy.md"><img src="https://img.shields.io/badge/Gizlilik-Politikas%C4%B1-536DFE" alt="Gizlilik Politikası"></a>
 </p>
 
-<p align="center">
-  <img src="play_store_banner_1024x500.png" alt="ArFitness — kamerayla egzersiz takibi" width="720">
-</p>
+
 
 ArFitness, Google Play'de yayımlanan bir Android fitness uygulamasıdır. Egzersiz takibini, form geri bildirimini ve antrenman geçmişini tek bir uygulamada bir araya getirir.
 
